@@ -1,3 +1,5 @@
+<img width="1400" height="933" alt="screenshot" src="https://github.com/user-attachments/assets/99c1a4ca-c92c-431e-a973-b3eac88692cf" />
+
 # Data Migration Toolkit
 
 A small, repeatable ETL utility that reads CSV, JSON, or XML records, normalizes and validates them, then upserts them into SQLite using a stable external ID.
